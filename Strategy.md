@@ -1,0 +1,3 @@
+Answer this questions about the compeny's strategy
+
+1. https://hbr.org/2017/11/8-tough-questions-to-ask-about-your-companys-strategy
