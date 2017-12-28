@@ -1,0 +1,7 @@
+# Become a pro at programming with python
+* Learn about data structures
+* Make web pages with python
+* compare with c++ programmig
+# Become a pro at programming with c++
+# Become a super pro in big data analytics
+* Enroll in the Data Science and Big Data analytics: Making data driven decisions in xPRO of MIT [in this link](https://mitxpro.mit.edu/courses/course-v1:MITxPRO+DSx+1T2018/about?), the cost is quite expensive but is doable.
