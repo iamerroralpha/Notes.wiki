@@ -8,6 +8,7 @@
 
 # Lack of inspiration? 
 
-1. Be the person you needed when you were younger
+1. Be the person you needed when you were younger.
 1. Health is your own; money belongs to others; power is temporary; and reputation is eternal.
+1. Stubborn and arrogant.
 
