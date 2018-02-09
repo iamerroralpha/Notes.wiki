@@ -16,3 +16,7 @@
 # Book that contains technical stuff
 
 1. [Automate boring stuff wiht python](https://automatetheboringstuff.com/)
+
+# Python even for microcontrollers
+
+1. [micropython](https://micropython.org/)
