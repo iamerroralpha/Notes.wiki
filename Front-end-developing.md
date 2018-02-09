@@ -11,3 +11,7 @@
 # Web computing
 
 1. [django](https://www.djangoproject.com/)
+
+#Book that contains technical stuff
+
+1. [Automate boring stuff wiht python](https://automatetheboringstuff.com/)
