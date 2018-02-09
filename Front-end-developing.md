@@ -7,6 +7,7 @@
 
 1. [ThInter ](https://wiki.python.org/moin/TkInter)
 1. [PyQT](https://riverbankcomputing.com/software/pyqt/intro)
+1. https://pybee.org/project/using/
 
 # Web computing
 
