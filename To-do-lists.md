@@ -12,3 +12,4 @@
 # Smart contracts
 * Put them on a distribuited ledger
 * Profit
+* Check out [this article](https://hbr.org/2018/03/the-b2b-elements-of-value) that presents some elements that your systems should have.
