@@ -9,3 +9,6 @@
 * Learn depth first search and breadth first search
 * Symbol table data structures (hash tables, balanced trees, skip lists, etc.)
 * Dynamic programing
+# Smart contracts
+* Put them on a distribuited ledger
+* Profit
